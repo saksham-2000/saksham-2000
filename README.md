@@ -1,10 +1,10 @@
-<p align="center">
+<!-- <p align="center">
   <img src="https://komarev.com/ghpvc/?username=saksham-2000&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
   &nbsp;
   <img src="https://img.shields.io/github/followers/saksham-2000?label=Followers&style=flat&color=0e75b6" alt="GitHub Followers" />
   &nbsp;
   <img src="https://img.shields.io/github/stars/saksham-2000?label=Total%20Stars&style=flat&color=0e75b6" alt="Total Stars" />
-</p>
+</p> -->
 
 <!-- Line Below is commented.Do NOT!! -->
 <!-- 
